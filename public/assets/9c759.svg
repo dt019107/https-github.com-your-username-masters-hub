@@ -1,0 +1,19 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="150" height="150" viewBox="0 0 150 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 42596" filter="url(#filter0_d_0_182)">
+<circle id="Ellipse 333" cx="75" cy="40" r="30" fill="#5B40FF"/>
+<g id="Dropbox">
+<path id="Combined Shape" d="M82.3086 48.3242L74.5557 53.2637L66.8027 48.3242L74.5557 43.3857L82.3086 48.3242ZM90 31.9395L82.2998 36.8438L90 41.748L82.2471 46.6875L74.5 41.751L66.7529 46.6875L59 41.748L66.6992 36.8438L59 31.9395L66.7529 27L74.5 31.9355L82.2471 27L90 31.9395ZM66.8057 36.8428L74.5 41.7441L82.1934 36.8428L74.5 31.9424L66.8057 36.8428Z" fill="white"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_0_182" x="0" y="0" width="150" height="150" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="35"/>
+<feGaussianBlur stdDeviation="22.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.027451 0 0 0 0 0.054902 0 0 0 0 0.152941 0 0 0 0.05 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_182"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_182" result="shape"/>
+</filter>
+</defs>
+</svg>
