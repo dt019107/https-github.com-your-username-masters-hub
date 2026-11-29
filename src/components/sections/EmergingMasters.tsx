@@ -122,7 +122,7 @@ export function EmergingMasters() {
                           />
                           {master.verified && (
                             <img
-                              src="/assets/3c9e3.svg"
+                              src="./assets/3c9e3.svg"
                               alt="Verified master"
                               className="absolute right-0 bottom-0 size-3.5"
                             />
@@ -130,7 +130,7 @@ export function EmergingMasters() {
                         </div>
 
                         <div className="flex items-center justify-center gap-1.5 px-2">
-                          <img src="/assets/97465.svg" alt="" className="size-[15px]" />
+                          <img src="./assets/97465.svg" alt="" className="size-[15px]" />
                           <p className="text-sm text-[#2c2c34]">
                             <span className="font-semibold">{master.rating}</span>{" "}
                             <span className="text-xs text-[#6b6f7e]">({master.reviews})</span>

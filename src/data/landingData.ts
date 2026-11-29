@@ -12,13 +12,13 @@ export interface MasterProfile {
 }
 
 export const MASTER_CATEGORIES = [
-  { id: "Developer", label: "Developer", icon: "/assets/6a804.svg" },
-  { id: "UI Designer", label: "UI Designer", icon: "/assets/4bf5f.svg" },
-  { id: "Project Manager", label: "Project Manager", icon: "/assets/a8a25.svg" },
-  { id: "Designer", label: "Designer", icon: "/assets/aebf2.svg" },
-  { id: "Accountant", label: "Accountant", icon: "/assets/35080.svg" },
-  { id: "Human Resource", label: "Human Resource", icon: "/assets/8dd15.svg" },
-  { id: "Marketing", label: "Marketing", icon: "/assets/2faef.svg" },
+  { id: "Developer", label: "Developer", icon: "./assets/6a804.svg" },
+  { id: "UI Designer", label: "UI Designer", icon: "./assets/4bf5f.svg" },
+  { id: "Project Manager", label: "Project Manager", icon: "./assets/a8a25.svg" },
+  { id: "Designer", label: "Designer", icon: "./assets/aebf2.svg" },
+  { id: "Accountant", label: "Accountant", icon: "./assets/35080.svg" },
+  { id: "Human Resource", label: "Human Resource", icon: "./assets/8dd15.svg" },
+  { id: "Marketing", label: "Marketing", icon: "./assets/2faef.svg" },
 ] as const;
 
 export const MASTERS_DATA: MasterProfile[] = [
@@ -29,7 +29,7 @@ export const MASTERS_DATA: MasterProfile[] = [
     category: "UI Designer",
     rating: "4.8",
     reviews: 6,
-    avatar: "/assets/d20b0.png",
+    avatar: "./assets/d20b0.png",
     skills: ["Gimp", "Wordpress"],
     verified: true,
   },
@@ -40,7 +40,7 @@ export const MASTERS_DATA: MasterProfile[] = [
     category: "UI Designer",
     rating: "4.8",
     reviews: 6,
-    avatar: "/assets/d9339.png",
+    avatar: "./assets/d9339.png",
     skills: ["Elementor", "Wix", "Illustrator"],
     featured: true,
   },
@@ -51,7 +51,7 @@ export const MASTERS_DATA: MasterProfile[] = [
     category: "UI Designer",
     rating: "4.8",
     reviews: 6,
-    avatar: "/assets/8b57e.png",
+    avatar: "./assets/8b57e.png",
     skills: ["Figma", "Elementor", "Wordpress"],
     verified: true,
   },
@@ -62,7 +62,7 @@ export const MASTERS_DATA: MasterProfile[] = [
     category: "UI Designer",
     rating: "4.8",
     reviews: 6,
-    avatar: "/assets/9ebcb.png",
+    avatar: "./assets/9ebcb.png",
     skills: ["Figma", "Wordpress", "Gimp"],
     verified: true,
   },
@@ -73,7 +73,7 @@ export const MASTERS_DATA: MasterProfile[] = [
     category: "UI Designer",
     rating: "4.8",
     reviews: 6,
-    avatar: "/assets/61f0b.png",
+    avatar: "./assets/61f0b.png",
     skills: ["Wordpress", "Wix", "Illustrator"],
   },
   {
@@ -83,7 +83,7 @@ export const MASTERS_DATA: MasterProfile[] = [
     category: "UI Designer",
     rating: "4.8",
     reviews: 6,
-    avatar: "/assets/dd8f5.png",
+    avatar: "./assets/dd8f5.png",
     skills: ["Elementor", "Wordpress"],
     verified: true,
   },
@@ -94,7 +94,7 @@ export const MASTERS_DATA: MasterProfile[] = [
     category: "UI Designer",
     rating: "4.8",
     reviews: 6,
-    avatar: "/assets/cc9b8.png",
+    avatar: "./assets/cc9b8.png",
     skills: ["Framer", "Webflow", "Wix"],
   },
   {
@@ -104,7 +104,7 @@ export const MASTERS_DATA: MasterProfile[] = [
     category: "UI Designer",
     rating: "4.8",
     reviews: 6,
-    avatar: "/assets/84205.png",
+    avatar: "./assets/84205.png",
     skills: ["Gimp", "Figma", "Webflow"],
   },
 ];
@@ -122,20 +122,20 @@ export const SHOWCASE_ITEMS: ShowcaseItem[] = [
     id: "floyd-miles",
     name: "Floyd Miles",
     role: "Graphics Designer",
-    image: "/assets/7cea9.png",
+    image: "./assets/7cea9.png",
   },
   {
     id: "brooklyn-simmons",
     name: "Brooklyn Simmons",
     role: "UIUX Designer",
-    image: "/assets/61f01.png",
+    image: "./assets/61f01.png",
     active: true,
   },
   {
     id: "wade-warren",
     name: "Wade Warren",
     role: "Software Developer",
-    image: "/assets/c9208.png",
+    image: "./assets/c9208.png",
   },
 ];
 
@@ -153,21 +153,21 @@ export const TESTIMONIALS: TestimonialItem[] = [
     author: "Manuel Rikob",
     role: "CEO of Intel",
     quote: "“Working with Master in me has been an incredibly painless and enjoyable experience.”",
-    videoPoster: "/assets/2cce8.png",
+    videoPoster: "./assets/2cce8.png",
   },
   {
     id: "brooklyn-simmons",
     author: "Brooklyn Simmons",
     role: "Design Lead at Spotify",
     quote: "“Masters Hub connected our product team with top-tier designers in less than a week.”",
-    videoPoster: "/assets/61f01.png",
+    videoPoster: "./assets/61f01.png",
   },
   {
     id: "wade-warren",
     author: "Wade Warren",
     role: "VP Engineering at Stripe",
     quote: "“Video resumes and verified skill portfolios made hiring fast, transparent, and reliable.”",
-    videoPoster: "/assets/c9208.png",
+    videoPoster: "./assets/c9208.png",
   },
 ];
 

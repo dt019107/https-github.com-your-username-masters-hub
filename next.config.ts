@@ -1,10 +1,14 @@
 import type { NextConfig } from "next";
 
+const isGithubActions = process.env.GITHUB_ACTIONS === "true";
+
 const nextConfig: NextConfig = {
-  /* config options here */
   devIndicators: false,
-  cacheComponents: true,
-  partialPrefetching: true,
+  output: "export",
+  images: {
+    unoptimized: true,
+  },
+  basePath: isGithubActions ? "/https-github.com-your-username-masters-hub" : "",
   turbopack: {
     rules: {
       "*.css": {

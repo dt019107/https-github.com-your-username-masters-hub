@@ -8,10 +8,10 @@ const OTHER_LINKS = ["How it works", "Terms and condition", "Privacy Policy", "A
 const ABOUT_LINKS = ["Company milestone", "Web mail", "Board of Directors", "Senior Management"];
 
 const SOCIAL_ICONS = [
-  { src: "/assets/29f08.svg", label: "Facebook" },
-  { src: "/assets/1b40d.svg", label: "Twitter" },
-  { src: "/assets/a6a01.svg", label: "LinkedIn" },
-  { src: "/assets/134a8.svg", label: "Instagram" },
+  { src: "./assets/29f08.svg", label: "Facebook" },
+  { src: "./assets/1b40d.svg", label: "Twitter" },
+  { src: "./assets/a6a01.svg", label: "LinkedIn" },
+  { src: "./assets/134a8.svg", label: "Instagram" },
 ];
 
 export function CtaFooter() {
@@ -49,7 +49,7 @@ export function CtaFooter() {
               className="flex w-full max-w-[520px] flex-col gap-3 sm:flex-row sm:items-center sm:gap-2.5"
             >
               <div className="flex flex-1 items-center gap-2 rounded-[8px] border border-[#c7cad5] bg-white px-4 py-2.5 focus-within:border-2 focus-within:border-[#4262ff]">
-                <img src="/assets/68502.svg" alt="" className="size-5 shrink-0 opacity-70" />
+                <img src="./assets/68502.svg" alt="" className="size-5 shrink-0 opacity-70" />
                 <label htmlFor="cta-email-input" className="sr-only">
                   Your email address
                 </label>

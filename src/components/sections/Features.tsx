@@ -25,21 +25,21 @@ export function Features() {
             className="pointer-events-none hidden lg:flex items-center justify-center absolute inset-0 opacity-60"
           >
             <motion.img
-              src="/assets/d9c3c.svg"
+              src="./assets/d9c3c.svg"
               alt=""
               animate={{ rotate: 360 }}
               transition={{ duration: 60, repeat: Infinity, ease: "linear" }}
               className="absolute size-[636px]"
             />
             <motion.img
-              src="/assets/008d6.svg"
+              src="./assets/008d6.svg"
               alt=""
               animate={{ rotate: -360 }}
               transition={{ duration: 48, repeat: Infinity, ease: "linear" }}
               className="absolute size-[532px]"
             />
-            <img src="/assets/b459b.svg" alt="" className="absolute size-[408px]" />
-            <img src="/assets/9d33b.svg" alt="" className="absolute size-[286px]" />
+            <img src="./assets/b459b.svg" alt="" className="absolute size-[408px]" />
+            <img src="./assets/9d33b.svg" alt="" className="absolute size-[286px]" />
           </div>
 
           {/* Center Whiteboard-Framed Video Resume Mockup */}
@@ -52,7 +52,7 @@ export function Features() {
             className="relative z-10 h-[380px] w-full max-w-[349px] overflow-hidden rounded-[16px] border border-[#eef0f3] bg-[#1c1c1e] shadow-[0_12px_32px_-4px_rgba(5,0,56,0.08)] sm:h-[460px] lg:max-w-[310px] xl:max-w-[349px] lg:h-[572px]"
           >
             <img
-              src="/assets/2cce8.png"
+              src="./assets/2cce8.png"
               alt="Video Resume preview"
               className="h-full w-full object-cover"
             />
@@ -81,7 +81,7 @@ export function Features() {
               whileHover={{ y: -6, rotate: -1 }}
               className="lg:absolute lg:left-0 lg:top-[130px] z-20 flex flex-col items-center gap-4 rounded-[28px] bg-[#ffc6c6] p-7 text-center text-[#1c1c1e] shadow-[0_4px_12px_rgba(5,0,56,0.06)] lg:w-[240px] xl:w-[272px]"
             >
-              <img src="/assets/7e4c1.svg" alt="" className="size-11" />
+              <img src="./assets/7e4c1.svg" alt="" className="size-11" />
               <div className="flex flex-col gap-1">
                 <h3 className="text-[22px] font-medium leading-[1.3] text-[#1c1c1e]">
                   Showcase Work
@@ -102,7 +102,7 @@ export function Features() {
               whileHover={{ y: -6, rotate: 1 }}
               className="lg:absolute lg:left-0 lg:top-[410px] z-20 flex items-center gap-4 rounded-[28px] bg-[#ffd02f] p-6 text-[#1c1c1e] shadow-[0_4px_12px_rgba(5,0,56,0.06)] lg:w-[240px] xl:w-[272px]"
             >
-              <img src="/assets/5920d.svg" alt="" className="size-11 shrink-0" />
+              <img src="./assets/5920d.svg" alt="" className="size-11 shrink-0" />
               <div className="flex flex-col">
                 <span className="text-[28px] font-medium leading-[1.15] tracking-[-0.5px] text-[#1c1c1e]">
                   <CountUp to={100} suffix="K +" />
@@ -122,7 +122,7 @@ export function Features() {
               whileHover={{ y: -6, rotate: 1 }}
               className="lg:absolute lg:right-0 lg:top-[83px] z-20 flex items-center gap-3 rounded-[28px] bg-[#c3faf5] p-6 text-[#1c1c1e] shadow-[0_4px_12px_rgba(5,0,56,0.06)] lg:w-[240px] xl:w-[272px]"
             >
-              <img src="/assets/dd488.svg" alt="" className="size-11 shrink-0" />
+              <img src="./assets/dd488.svg" alt="" className="size-11 shrink-0" />
               <h3 className="text-[20px] font-medium leading-[1.3] text-[#1c1c1e]">
                 Networking Opportunities
               </h3>
@@ -137,7 +137,7 @@ export function Features() {
               whileHover={{ y: -6, rotate: -1 }}
               className="lg:absolute lg:right-0 lg:top-[215px] z-20 flex flex-col items-center gap-4 rounded-[28px] bg-[#fde0f0] p-7 text-center text-[#1c1c1e] shadow-[0_4px_12px_rgba(5,0,56,0.06)] lg:w-[240px] xl:w-[272px]"
             >
-              <img src="/assets/5b623.svg" alt="" className="size-11" />
+              <img src="./assets/5b623.svg" alt="" className="size-11" />
               <div className="flex flex-col gap-1">
                 <h3 className="text-[22px] font-medium leading-[1.3] text-[#1c1c1e]">
                   Resume Builder

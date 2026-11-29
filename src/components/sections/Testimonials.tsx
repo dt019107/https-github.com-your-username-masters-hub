@@ -62,7 +62,7 @@ export function Testimonials() {
                 aria-label="Previous testimonial"
                 className="flex size-11 items-center justify-center rounded-full border border-[#2c2c34] bg-[#2c2c34] transition-colors hover:bg-white group cursor-pointer"
               >
-                <img src="/assets/1054c.svg" alt="" className="size-4 invert group-hover:invert-0" />
+                <img src="./assets/1054c.svg" alt="" className="size-4 invert group-hover:invert-0" />
               </motion.button>
               <motion.button
                 type="button"
@@ -72,7 +72,7 @@ export function Testimonials() {
                 aria-label="Next testimonial"
                 className="flex size-11 items-center justify-center rounded-full bg-[#4262ff] transition-colors hover:bg-[#5b76fe] cursor-pointer"
               >
-                <img src="/assets/1824c.svg" alt="" className="size-4" />
+                <img src="./assets/1824c.svg" alt="" className="size-4" />
               </motion.button>
             </div>
           </div>

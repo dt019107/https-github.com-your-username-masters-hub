@@ -7,12 +7,12 @@ import { PrimaryButton } from "@/components/ui/Button";
 import { MagneticWrap } from "@/components/ui/MotionPrimitives";
 
 const HERO_PHOTOS = [
-  { src: "/assets/25326.png", bg: "bg-[#ffe6cd]", alt: "Creative professional smiling", hideOnMobile: true },
-  { src: "/assets/9e8f8.png", bg: "bg-[#fff4c4]", alt: "Designer working on laptop", hideOnMobile: false },
-  { src: "/assets/9e16a.png", bg: "bg-[#f5f3ff]", alt: "Software developer portrait", hideOnMobile: false },
-  { src: "/assets/1f9fe.png", bg: "bg-[#c3faf5]", alt: "Product strategist portrait", hideOnMobile: false },
-  { src: "/assets/25326.png", bg: "bg-[#fde0f0]", alt: "Marketing specialist portrait", hideOnMobile: false },
-  { src: "/assets/1f9fe.png", bg: "bg-[#ffc6c6]", alt: "UI designer portrait", hideOnMobile: true },
+  { src: "./assets/25326.png", bg: "bg-[#ffe6cd]", alt: "Creative professional smiling", hideOnMobile: true },
+  { src: "./assets/9e8f8.png", bg: "bg-[#fff4c4]", alt: "Designer working on laptop", hideOnMobile: false },
+  { src: "./assets/9e16a.png", bg: "bg-[#f5f3ff]", alt: "Software developer portrait", hideOnMobile: false },
+  { src: "./assets/1f9fe.png", bg: "bg-[#c3faf5]", alt: "Product strategist portrait", hideOnMobile: false },
+  { src: "./assets/25326.png", bg: "bg-[#fde0f0]", alt: "Marketing specialist portrait", hideOnMobile: false },
+  { src: "./assets/1f9fe.png", bg: "bg-[#ffc6c6]", alt: "UI designer portrait", hideOnMobile: true },
 ];
 
 const HEADLINE_WORDS = ["Showcase", "Your", "Mastery.", "Get", "Connected"];
@@ -86,7 +86,7 @@ export function Hero() {
         >
           <div className="flex flex-1 flex-col gap-3 rounded-[8px] border border-[#c7cad5] bg-white px-4 py-2.5 sm:flex-row sm:items-center sm:gap-4 transition-colors duration-150 focus-within:border-2 focus-within:border-[#4262ff]">
             <div className="flex flex-1 items-center gap-2">
-              <img src="/assets/e8de4.svg" alt="" className="size-5 shrink-0 opacity-70" />
+              <img src="./assets/e8de4.svg" alt="" className="size-5 shrink-0 opacity-70" />
               <label htmlFor="hero-skill-input" className="sr-only">
                 Skill or job title
               </label>
@@ -103,7 +103,7 @@ export function Hero() {
             <div aria-hidden="true" className="hidden h-6 w-px bg-[#e0e2e8] sm:block" />
 
             <div className="flex flex-1 items-center gap-2">
-              <img src="/assets/03d32.svg" alt="" className="size-5 shrink-0 opacity-70" />
+              <img src="./assets/03d32.svg" alt="" className="size-5 shrink-0 opacity-70" />
               <label htmlFor="hero-location-input" className="sr-only">
                 Location
               </label>

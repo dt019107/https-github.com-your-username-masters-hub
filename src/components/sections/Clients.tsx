@@ -6,29 +6,29 @@ import { SectionHeader } from "@/components/ui/SectionHeader";
 import { Reveal } from "@/components/ui/MotionPrimitives";
 
 const TRACK_1_LOGOS = [
-  { src: "/assets/df654.png", alt: "Partner brand 1", padded: true },
-  { src: "/assets/80547.svg", alt: "Partner brand 2" },
-  { src: "/assets/c8b38.svg", alt: "Partner brand 3" },
-  { src: "/assets/0f3c2.svg", alt: "Partner brand 4" },
-  { src: "/assets/f009d.png", alt: "Partner brand 5", padded: true },
-  { src: "/assets/4acf0.svg", alt: "Partner brand 6" },
-  { src: "/assets/98b83.png", alt: "Partner brand 7", padded: true },
-  { src: "/assets/6f90a.svg", alt: "Spotify", circleBg: "bg-[#1ed760]" },
-  { src: "/assets/906a5.png", alt: "Partner brand 9", padded: true },
-  { src: "/assets/9aa9c.svg", alt: "Partner brand 10" },
-  { src: "/assets/eb086.svg", alt: "Partner brand 11", darkBg: true },
+  { src: "./assets/df654.png", alt: "Partner brand 1", padded: true },
+  { src: "./assets/80547.svg", alt: "Partner brand 2" },
+  { src: "./assets/c8b38.svg", alt: "Partner brand 3" },
+  { src: "./assets/0f3c2.svg", alt: "Partner brand 4" },
+  { src: "./assets/f009d.png", alt: "Partner brand 5", padded: true },
+  { src: "./assets/4acf0.svg", alt: "Partner brand 6" },
+  { src: "./assets/98b83.png", alt: "Partner brand 7", padded: true },
+  { src: "./assets/6f90a.svg", alt: "Spotify", circleBg: "bg-[#1ed760]" },
+  { src: "./assets/906a5.png", alt: "Partner brand 9", padded: true },
+  { src: "./assets/9aa9c.svg", alt: "Partner brand 10" },
+  { src: "./assets/eb086.svg", alt: "Partner brand 11", darkBg: true },
 ];
 
 const TRACK_2_LOGOS = [
-  { src: "/assets/51d69.png", alt: "Partner brand 12", padded: false },
-  { src: "/assets/bc347.svg", alt: "Partner brand 13" },
-  { src: "/assets/dfed5.svg", alt: "Partner brand 14" },
-  { src: "/assets/9c759.svg", alt: "Partner brand 16" },
-  { src: "/assets/088b7.svg", alt: "Partner brand 17" },
-  { src: "/assets/7e202.svg", alt: "Twitter", circleBg: "bg-[#1da1f2]" },
-  { src: "/assets/8df3a.svg", alt: "Discord", circleBg: "bg-[#5865f2]" },
-  { src: "/assets/4641c.png", alt: "Partner brand 20", padded: true },
-  { src: "/assets/bfbba.png", alt: "Partner brand 21", padded: false },
+  { src: "./assets/51d69.png", alt: "Partner brand 12", padded: false },
+  { src: "./assets/bc347.svg", alt: "Partner brand 13" },
+  { src: "./assets/dfed5.svg", alt: "Partner brand 14" },
+  { src: "./assets/9c759.svg", alt: "Partner brand 16" },
+  { src: "./assets/088b7.svg", alt: "Partner brand 17" },
+  { src: "./assets/7e202.svg", alt: "Twitter", circleBg: "bg-[#1da1f2]" },
+  { src: "./assets/8df3a.svg", alt: "Discord", circleBg: "bg-[#5865f2]" },
+  { src: "./assets/4641c.png", alt: "Partner brand 20", padded: true },
+  { src: "./assets/bfbba.png", alt: "Partner brand 21", padded: false },
 ];
 
 function LogoCircle({

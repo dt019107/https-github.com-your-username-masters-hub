@@ -50,7 +50,7 @@ export function Faq() {
           </div>
 
           <motion.img
-            src={isOpen ? "/assets/577a5.svg" : "/assets/dcabf.svg"}
+            src={isOpen ? "./assets/577a5.svg" : "./assets/dcabf.svg"}
             alt=""
             animate={{ rotate: isOpen ? 180 : 0 }}
             transition={{ duration: 0.2 }}

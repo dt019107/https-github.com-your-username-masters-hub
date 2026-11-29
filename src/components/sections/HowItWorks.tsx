@@ -9,7 +9,7 @@ const STEPS = [
     number: "01",
     title: "Sign Up and create Account",
     description: "Fill out your details and showcase your skills.",
-    icon: "/assets/a1961.svg",
+    icon: "./assets/a1961.svg",
     iconBg: "bg-[#fff4c4]",
     numberRight: false,
   },
@@ -17,7 +17,7 @@ const STEPS = [
     number: "02",
     title: "Upload Your Portfolio",
     description: "Add your resume, videos, and more.",
-    icon: "/assets/b2172.svg",
+    icon: "./assets/b2172.svg",
     iconBg: "bg-[#c3faf5]",
     numberRight: true,
   },
@@ -25,7 +25,7 @@ const STEPS = [
     number: "03",
     title: "Get Discovered",
     description: "Let employers find and contact you.",
-    icon: "/assets/6b936.svg",
+    icon: "./assets/6b936.svg",
     iconBg: "bg-[#fde0f0]",
     numberRight: false,
   },
@@ -96,7 +96,7 @@ export function HowItWorks() {
               className="h-[240px] sm:h-[339px] overflow-hidden rounded-[16px] border border-[#eef0f3] shadow-[0_12px_32px_-4px_rgba(5,0,56,0.08)]"
             >
               <img
-                src="/assets/3375c.png"
+                src="./assets/3375c.png"
                 alt="Professional collaborating"
                 className="h-full w-full object-cover"
               />
@@ -112,17 +112,17 @@ export function HowItWorks() {
             >
               <div className="flex -space-x-2">
                 <img
-                  src="/assets/be2b8.png"
+                  src="./assets/be2b8.png"
                   alt=""
                   className="size-10 sm:size-12 rounded-full border-2 border-white object-cover"
                 />
                 <img
-                  src="/assets/81705.png"
+                  src="./assets/81705.png"
                   alt=""
                   className="size-10 sm:size-12 rounded-full border-2 border-white object-cover"
                 />
                 <img
-                  src="/assets/d7925.png"
+                  src="./assets/d7925.png"
                   alt=""
                   className="size-10 sm:size-12 rounded-full border-2 border-white object-cover"
                 />
@@ -146,7 +146,7 @@ export function HowItWorks() {
             className="col-span-12 sm:col-span-7 h-[320px] sm:h-[493px] overflow-hidden rounded-[16px] border border-[#eef0f3] shadow-[0_12px_32px_-4px_rgba(5,0,56,0.08)]"
           >
             <img
-              src="/assets/2cce8.png"
+              src="./assets/2cce8.png"
               alt="Master presenting portfolio"
               className="h-full w-full object-cover"
             />

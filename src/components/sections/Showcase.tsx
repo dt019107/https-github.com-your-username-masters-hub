@@ -33,7 +33,7 @@ export function Showcase() {
               aria-label="Previous talent"
               className="flex size-11 items-center justify-center rounded-full border border-[#e0e2e8] bg-white transition-colors hover:bg-[#f7f8fa] cursor-pointer"
             >
-              <img src="/assets/1054c.svg" alt="" className="size-4" />
+              <img src="./assets/1054c.svg" alt="" className="size-4" />
             </motion.button>
             <motion.button
               type="button"
@@ -43,7 +43,7 @@ export function Showcase() {
               aria-label="Next talent"
               className="flex size-11 items-center justify-center rounded-full bg-[#1c1c1e] transition-colors hover:bg-[#2c2c34] cursor-pointer"
             >
-              <img src="/assets/1824c.svg" alt="" className="size-4" />
+              <img src="./assets/1824c.svg" alt="" className="size-4" />
             </motion.button>
           </div>
         </Reveal>
@@ -96,7 +96,7 @@ export function Showcase() {
                     }`}
                   >
                     <img
-                      src={isHighlighted ? "/assets/432e5.svg" : "/assets/432e5.svg"}
+                      src={isHighlighted ? "./assets/432e5.svg" : "./assets/432e5.svg"}
                       alt=""
                       className="size-4"
                     />
